@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Alvin Suryadi">
+  <title>Alvin Suryadi — Portofolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <nav>
+      <a href="#" class="logo">AS<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Halo, saya</p>
+      <h1>Alvin Suryadi</h1>
+      <h2 id="typed-text"></h2>
+      <p class="hero-desc">Deskripsi singkat tentang diri Anda — apa yang Anda kerjakan dan kenapa Anda tertarik padanya.</p>
+      <div class="hero-actions">
+        <a href="#proyek" class="btn btn-primary">Lihat Proyek</a>
+        <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="section">
+    <div class="container">
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Paragraf tentang latar belakang, pengalaman, dan perjalanan karier Anda.</p>
+          <p>Pengalaman kerja, pendidikan, dan hal-hal menarik yang pernah Anda kerjakan.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-number" data-target="5">0</span><span class="stat-label">Tahun Pengalaman</span></div>
+          <div class="stat"><span class="stat-number" data-target="20">0</span><span class="stat-label">Proyek Selesai</span></div>
+          <div class="stat"><span class="stat-number" data-target="10">0</span><span class="stat-label">Klien Puas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="keahlian" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Keahlian</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+            <li>React / Vue</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js / Python</li>
+            <li>Database (SQL / NoSQL)</li>
+            <li>REST API</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Lainnya</h3>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>UI/UX Design</li>
+            <li>Deployment & DevOps</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyek" class="section">
+    <div class="container">
+      <h2 class="section-title">Proyek</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-thumb">Proj 1</div>
+          <div class="project-info">
+            <h3>Nama Proyek</h3>
+            <p>Deskripsi singkat proyek, teknologi yang digunakan, dan hasilnya.</p>
+            <a href="#" class="project-link">Lihat Detail →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb">Proj 2</div>
+          <div class="project-info">
+            <h3>Nama Proyek</h3>
+            <p>Deskripsi singkat proyek, teknologi yang digunakan, dan hasilnya.</p>
+            <a href="#" class="project-link">Lihat Detail →</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb">Proj 3</div>
+          <div class="project-info">
+            <h3>Nama Proyek</h3>
+            <p>Deskripsi singkat proyek, teknologi yang digunakan, dan hasilnya.</p>
+            <a href="#" class="project-link">Lihat Detail →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Kontak</h2>
+      <p class="contact-sub">Tertarik untuk bekerja sama? Hubungi saya.</p>
+      <div class="contact-links">
+        <a href="mailto:email@example.com" class="contact-item">Email</a>
+        <a href="https://github.com/username" target="_blank" rel="noopener" class="contact-item">GitHub</a>
+        <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" class="contact-item">LinkedIn</a>
+        <a href="https://instagram.com/username" target="_blank" rel="noopener" class="contact-item">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Dibuat oleh Alvin Suryadi &copy; 2026</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

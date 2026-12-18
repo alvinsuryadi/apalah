@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-alvin-suryadi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portofolio website Alvin Suryadi",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "serve": "npx serve . -l 3000"
+  }
+}
